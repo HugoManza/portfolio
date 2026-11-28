@@ -92,27 +92,27 @@ const ProjectTemplate = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid1} alt="" /></a>
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid2}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid2} alt="" /></a>
                             </div>
                             <div className="imagesFramed">
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid3}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid3} alt="" /></a>
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid4}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid4} alt="" /></a>
                             </div>
                             <div className="imagesFramed">
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid5}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid5} alt="" /></a>
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid6}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid6} alt="" /></a>
@@ -123,7 +123,7 @@ const ProjectTemplate = () => {
                                     <h2>{project.remark}</h2>
                                     <p>{project.remarkText} </p>
                                 </div>
-                                <a href={project.images.grid1}
+                                <a href={project.images.grid7}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="imageCont"><img src={project.images.grid7} alt="" /></a>
