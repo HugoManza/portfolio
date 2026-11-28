@@ -43,6 +43,7 @@ const ProjectTemplate = () => {
                             key={project.id}
                             className="topImageContent"
                         />
+                        
                     )}
                 </div>
 

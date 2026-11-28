@@ -30,7 +30,8 @@ export const projectsData = [
         highImage: "/portfolio/projectImages/exchange/High.webp",
         images: {
 
-            productTop: "/portfolio/projectImages/exchange/Image (2).webp",
+            productTop: "/portfolio/projectImages/exchange/Image (1).webp",
+      
 
             productImage: "/portfolio/projectImages/exchange/Top.webp",
 
@@ -69,7 +70,7 @@ export const projectsData = [
                 "/portfolio/projectImages/exchange/Image (21).webp",
                 "/portfolio/projectImages/exchange/Image (22).webp",
                 "/portfolio/projectImages/exchange/Image (23).webp",
-            
+
 
             ]
 
