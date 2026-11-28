@@ -6,7 +6,7 @@ export const projectsData = [
         id: "ux-website",
         title: "Mobile Exchange App",
         subtitle: "A UX/ UI project fully functional in Figma",
-        projectColor: "#1beb14",
+        projectColor: "#0AAF3A",
         skills: ["UX / UI", "Web Design", "Prototyping"],
         Year: ["2025"],
         summary: "A project dedicated entirely to user-centered design. Our job was to make a working mid-fi to run user tests on, with which we would fix the friction points that came up. The goal was to make an item exchange website for our university, and test it with different students. We used a lot of different methods to get to these results, from user-persona tests, to different journey maps the users would have to take. \n \n This was a team project, so we worked together to come up with the different screens and how we perceived users would interact based on the different goals we had in mind. We slowly buffed out any of the pain or friction points we found, to make it as intuitive for users as possible.",
@@ -27,26 +27,26 @@ export const projectsData = [
 
         //Grid Image is both the select and the more projects Image
         gridImage: "/portfolio/projectImages/exchange/Image (1).webp",
-        highImage: "/portfolio/projectImages/exchange/High.png",
+        highImage: "/portfolio/projectImages/exchange/High.webp",
         images: {
 
-            productTop: "/portfolio/projectImages/exchange/Image (4).webp",
+            productTop: "/portfolio/projectImages/exchange/Image (2).webp",
 
-            productImage: "/portfolio/projectImages/exchange/Image (2).webp",
+            productImage: "/portfolio/projectImages/exchange/Top.webp",
 
-            takeawayImage: "/portfolio/projectImages/exchange/Image (7).webp",
+            takeawayImage: "/portfolio/projectImages/exchange/Image (1).webp",
 
-            grid1: "/portfolio/projectImages/exchange/Image (1).webp",
-            grid2: "/portfolio/projectImages/exchange/Image (2).webp",
-            grid3: "/portfolio/projectImages/exchange/Image (4).webp",
-            grid4: "/portfolio/projectImages/exchange/Image (3).webp",
-            grid5: "/portfolio/projectImages/exchange/Image (5).webp",
-            grid6: "/portfolio/projectImages/exchange/Image (6).webp",
-            grid7: "/portfolio/projectImages/exchange/Image (7).webp",
+            grid1: "/portfolio/projectImages/exchange/Image (6).webp",
+            grid2: "/portfolio/projectImages/exchange/Image (8).webp",
+            grid3: "/portfolio/projectImages/exchange/Image (11).webp",
+            grid4: "/portfolio/projectImages/exchange/Image (13).webp",
+            grid5: "/portfolio/projectImages/exchange/Image (14).webp",
+            grid6: "/portfolio/projectImages/exchange/Image (17).webp",
+            grid7: "/portfolio/projectImages/exchange/Image (23).webp",
 
 
             gallery: [
-                "/portfolio/projectImages/exchange/Image (1).webp",
+
                 "/portfolio/projectImages/exchange/Image (2).webp",
                 "/portfolio/projectImages/exchange/Image (3).webp",
                 "/portfolio/projectImages/exchange/Image (4).webp",
@@ -54,6 +54,22 @@ export const projectsData = [
                 "/portfolio/projectImages/exchange/Image (6).webp",
                 "/portfolio/projectImages/exchange/Image (7).webp",
                 "/portfolio/projectImages/exchange/Image (8).webp",
+                "/portfolio/projectImages/exchange/Image (9).webp",
+                "/portfolio/projectImages/exchange/Image (10).webp",
+                "/portfolio/projectImages/exchange/Image (11).webp",
+                "/portfolio/projectImages/exchange/Image (12).webp",
+                "/portfolio/projectImages/exchange/Image (13).webp",
+                "/portfolio/projectImages/exchange/Image (14).webp",
+                "/portfolio/projectImages/exchange/Image (15).webp",
+                "/portfolio/projectImages/exchange/Image (16).webp",
+                "/portfolio/projectImages/exchange/Image (17).webp",
+                "/portfolio/projectImages/exchange/Image (18).webp",
+                "/portfolio/projectImages/exchange/Image (19).webp",
+                "/portfolio/projectImages/exchange/Image (20).webp",
+                "/portfolio/projectImages/exchange/Image (21).webp",
+                "/portfolio/projectImages/exchange/Image (22).webp",
+                "/portfolio/projectImages/exchange/Image (23).webp",
+            
 
             ]
 
