@@ -29,38 +29,43 @@ const ProjectTemplate = () => {
             <Header />
 
             <div className="Project" >
-                <div className="topFramedContent">
-                    {project.videoPromo ? (
-                        // Si hay un videoPromo, renderiza el video
-                        <video className='topVideo' key={project.id} autoPlay loop muted>
-                            <source src={project.videoPromo} type="video/mp4" />
-                        </video>
-                    ) : (
-                        // Si NO hay videoPromo (es vacío o null), renderiza la imagen
-                        <img
-                            src={project.images.productTop}
-                            alt={`${project.title} Cover`}
-                            key={project.id}
-                            className="topImageContent"
-                        />
-                        
-                    )}
+                <div
+                    className="topFramedContent"
+
+                    style={{
+                        backgroundImage: `url("${project.images.productTop}")`,
+                    }}
+                >
+                    <div className="centerDiv">
+                        <div className="box" style={{ borderColor: project.projectColor }}>
+                            <div className="titleFrame">
+
+                                <h1 className="projectTitle">{project.title}</h1>
+                                <h4 className="projectSubtitle">{project.subtitle}</h4>
+                            </div>
+
+                        </div>
+                        <div className="skillsFrame">
+                            {project.skills.map((skill, index) => (
+                                <h5 key={index} className="skills" style={{ backgroundColor: project.projectColor }}>{skill}</h5>
+                            ))}
+                        </div>
+                    </div>
+
+
+
+
                 </div>
 
                 <div className="frameWidth">
 
                     <section className="introProject">
                         <div className="introTexts">
-                            <div className="skillsFrame">
-                                {project.skills.map((skill, index) => (
-                                    <h5 key={index} className="skills" style={{ backgroundColor: project.projectColor }}>{skill}</h5>
-                                ))}
-                            </div>
                             <div className="titleFrame">
 
-                                <h1 className="projectTitle">{project.title}</h1>
-                                <h3 className="projectSubtitle">{project.subtitle}</h3>
+                                <h2 className="projectTitle">{project.title}</h2>
                             </div>
+
                             <div className="summaryFrame">
 
                                 <p className="projectSummary">{project.summary}</p>
@@ -78,10 +83,10 @@ const ProjectTemplate = () => {
                     <section className="projectDark" style={{ borderColor: project.projectColor }}>
 
                         <div className="objectives">
+
                             <div className="objContainer">
                                 <h2 className="proyectObjective">{project.objective}</h2>
                             </div>
-                            <div className="roundShape" style={{ backgroundColor: project.projectColor }}></div>
                             <h4 className="objectiveHalf">{project.objectiveHalf} </h4>
                         </div>
 
