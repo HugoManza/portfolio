@@ -892,14 +892,29 @@ span {
                 width: 40%;
                 padding: 2.5rem 2rem;
                 background-color: $Main_Accent;
-                justify-content: center;
+                justify-content: space-between;
 
                 transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
 
                 display: flex;
                 flex-direction: column;
 
+                .skillsFrame {
+                    display: flex;
+                    gap: 1.5rem;
+
+                    justify-content: space-between;
+
+                    .skills {
+                        background-color: $Main_White;
+                        padding: .25rem 1.25rem .125rem;
+                        color: $Main_Accent;
+                    }
+                }
+
             }
+
+
 
             &:hover {
                 .imageContainer {
@@ -930,6 +945,8 @@ span {
 
     padding-top: 4rem;
 }
+
+
 
 
 .AboutMe {
@@ -2296,7 +2313,7 @@ blue {
                 padding: 0 1rem;
                 flex-direction: column-reverse;
                 justify-content: center;
-                
+
 
                 .box {
                     max-width: 100%;
@@ -2309,7 +2326,7 @@ blue {
                     justify-content: baseline;
                     gap: 0.25rem;
                     max-width: 70%;
-                  
+
                 }
 
             }
