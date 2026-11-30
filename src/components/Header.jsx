@@ -62,8 +62,9 @@ const Head = () => {
 
         <nav className="nav">
           <div className="navItems">
-            <Link to="/AboutMe" className="navButton " ><h5>About Me</h5></Link>
+           
             <Link to="/Projects" className="navButton"><h5>Projects</h5></Link>
+             <Link to="/AboutMe" className="navButton " ><h5>About</h5></Link>
             
             <a href="https://www.linkedin.com/in/hugo-manzano-lara/" target="_blank" className="navContact navButton  "><h5>Contact Me</h5  ></a>
           </div>
@@ -81,7 +82,7 @@ const Head = () => {
             <span className="material-symbols-outlined">close</span>
           </button>
           <Link to="/Projects" className='navButton' onClick={toggleMenu}><h5>Projects</h5></Link>
-          <Link to="/AboutMe" className='navButton hide' onClick={toggleMenu}><h5>About Me</h5></Link>
+          <Link to="/AboutMe" className='navButton' onClick={toggleMenu}><h5>About</h5></Link>
           <a className='navButton hide' href="#contact" onClick={toggleMenu}><h5>Contact</h5></a>
           <a href="https://www.linkedin.com/in/hugo-manzano-lara/" target="_blank" className="navContact navButton  "><h5>Contact Me</h5  ></a>
 

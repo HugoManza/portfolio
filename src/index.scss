@@ -397,14 +397,14 @@ span {
 
 
                         h1 {
-                            animation: SlideLeftIn .6s ease-out forwards;
-                            animation-delay: .4s;
+                            animation: SlideLeftIn .4s ease-out forwards;
+                            animation-delay: .0s;
                             opacity: 0;
                         }
 
                         h4 {
-                            animation: SlideLeftIn .6s ease-out forwards;
-                            animation-delay: .7s;
+                            animation: SlideLeftIn .4s ease-out forwards;
+                            animation-delay: .1s;
                             opacity: 0;
                         }
 
@@ -424,8 +424,8 @@ span {
                         transition: all .2s ease-in;
                         background-color: $Main_Accent;
 
-                        animation: SlideLeftIn .6s ease-out forwards;
-                        animation-delay: 1s;
+                        animation: SlideLeftIn .4s ease-out forwards;
+                        animation-delay: 0.2s;
                         opacity: 0;
 
                         h3 {
@@ -463,8 +463,9 @@ span {
                     max-width: 50%;
                     width: 100%;
                     opacity: 0;
-                    animation: SlideRightIn 1.6s ease-out forwards;
-                    animation-delay: 2.4s;
+                    animation: SlideRightIn .4s ease-out forwards;
+                    animation-delay: .3s;
+
 
                     .img {
                         object-fit: cover;
@@ -940,6 +941,7 @@ span {
 
 
 
+
     .topSection {
         min-width: 100vw;
         min-height: 100vh;
@@ -989,69 +991,39 @@ span {
         justify-self: center;
         padding-bottom: $Pad_Section;
 
-        .myExp {
-            display: flex;
-
-            flex-direction: column;
+        .profPro {
             width: 100%;
             display: flex;
-            justify-self: center;
+            flex-direction: column;
             gap: 2rem;
             padding-top: $Pad_Section;
-            padding-bottom: $Pad_Section;
 
             .centerFrame {
                 display: flex;
-                gap: 5rem;
-                justify-content: space-between;
+                gap: 2rem;
 
-                .side {
+                .leftSide {
+                    max-width: 50%;
+                    width: 100%;
+
+                    img {
+                        object-fit: cover;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+
+                .rightSide {
+                    max-width: 50%;
                     width: 100%;
                     display: flex;
                     flex-direction: column;
-                    gap: 3rem;
+                    gap: $Big_Gap;
 
 
-                    .experience {
-                        display: flex;
-                        flex-direction: column;
-                        gap: $Small_Gap;
-
-                        ul {
-                            display: flex;
-                            flex-direction: column;
-                            gap: .5rem;
-                        }
-
-                        .titles {
-                            display: flex;
-                            flex-direction: column;
-
-                            .clik {
-                                display: flex;
-                                flex-direction: column;
-                                padding-bottom: .125rem;
-                            }
-                        }
-
-                        a {
-                            text-decoration: underline;
-
-                            & :hover {
-                                color: $Main_Accent;
-                                text-decoration: underline;
-                            }
-                        }
-                    }
-
-                    li {
-                        list-style-type: disc;
-                    }
 
                 }
             }
-
-
         }
 
         .tools {
@@ -1225,59 +1197,95 @@ span {
         justify-content: center;
         padding-bottom: $Pad_Section;
 
-        .profPro {
+        .myExp {
+            display: flex;
+
+            flex-direction: column;
             width: 76%;
             display: flex;
-            flex-direction: column;
+            justify-self: center;
             gap: 2rem;
+            padding-top: $Pad_Section;
+            padding-bottom: $Pad_Section;
 
             .centerFrame {
                 display: flex;
-                gap: 2rem;
+                gap: 5rem;
+                justify-content: space-between;
 
-                .leftSide {
-                    max-width: 50%;
-                    width: 100%;
-
-                    img {
-                        object-fit: cover;
-                        width: 100%;
-                        height: 100%;
-                    }
-                }
-
-                .rightSide {
-                    max-width: 50%;
+                .side {
                     width: 100%;
                     display: flex;
                     flex-direction: column;
-                    gap: $Big_Gap;
-
-                    .cta {
-                        width: 100%;
-                        align-items: end;
-                        justify-content: end;
-                        justify-items: end;
-
-                        .button {
-                            width: max-content;
-                            justify-items: end;
-
-                            .butLetsWork {
-                                &:hover {
-                                    background-color: $Main_White;
-                                    color: $Main_Accent;
-                                }
-                            }
+                    gap: 3rem;
 
 
+                    .experience {
+                        display: flex;
+                        flex-direction: column;
+                        gap: $Small_Gap;
 
+                        ul {
+                            display: flex;
+                            flex-direction: column;
+                            gap: .5rem;
                         }
+
+                        .titles {
+                            display: flex;
+                            flex-direction: column;
+
+                            .clik {
+                                display: flex;
+                                flex-direction: column;
+                                padding-bottom: .125rem;
+                            }
+                        }
+
+                        a {
+                            text-decoration: underline;
+
+                            & :hover {
+                                color: $Main_Accent;
+                                text-decoration: underline;
+                            }
+                        }
+                    }
+
+                    li {
+                        list-style-type: disc;
                     }
 
                 }
             }
+
+
         }
+
+        .cta {
+            width: 100%;
+            align-items: end;
+            justify-content: end;
+            justify-items: end;
+            padding-top: 3rem;
+
+            .button {
+                width: max-content;
+                justify-items: end;
+
+                .butLetsWork {
+                    &:hover {
+                        background-color: $Main_White;
+                        color: $Main_Accent;
+                    }
+                }
+
+
+
+            }
+        }
+
+
     }
 
 
@@ -1360,7 +1368,7 @@ span {
     .topFramedContent {
         width: 100%;
         height: 100vh;
-     margin-top: 6rem;
+        margin-top: 6rem;
 
         justify-content: center;
         display: flex;
@@ -1516,8 +1524,8 @@ span {
 
             .projectGallery {
                 width: 100%;
-                max-width: 83%;
-                height: 90vh;
+
+
                 display: flex;
                 align-items: center;
                 flex-direction: column;
@@ -1529,7 +1537,7 @@ span {
                     height: 100%;
                     width: 100%;
                     align-items: center;
-                    justify-content: space-between;
+                    justify-content: center;
                     gap: 1rem;
 
                     .controlButtonDesktop {
@@ -1548,9 +1556,13 @@ span {
                         display: flex;
                         height: 100%;
                         width: 100%;
+                        max-width: 76%;
                         overflow: hidden;
                         align-items: center;
                         position: relative;
+                        aspect-ratio: 16/9;
+                        width: 100%;
+                        height: 100%;
 
 
                         .carouselTrack {
@@ -1561,6 +1573,7 @@ span {
                             min-width: 100%;
                             height: 100%;
                             gap: 1rem;
+                            aspect-ratio: 16/9;
 
                             .galleryPhoto {
                                 min-width: 100%;
@@ -1571,6 +1584,9 @@ span {
                                 img {
                                     min-width: 100%;
                                     object-fit: cover;
+                                    aspect-ratio: 16/9;
+                                    width: 100%;
+                                    height: 100%;
 
                                 }
 
@@ -2024,6 +2040,9 @@ blue {
                     align-content: center;
                     border-top: 1px solid $Side_LightGray;
 
+                    &:hover {
+                        background-color: $Main_Accent;
+                    }
 
 
                 }
@@ -2330,7 +2349,7 @@ blue {
 
                 .projectGallery {
 
-                    height: 40vh;
+
                     max-width: 100vw;
                     padding: 0 1rem;
 
@@ -2339,10 +2358,15 @@ blue {
                         align-self: center;
                         flex-direction: column;
 
+                        .photoCarusell {
+                            aspect-ratio: 16/9;
+                            width: 100%;
+                            height: 100%;
+                        }
+
+
                         .controlButtonDesktop {
                             display: none;
-
-
                         }
 
                         .mobilePhoneIcons {
@@ -2367,31 +2391,39 @@ blue {
                                 display: flex;
                             }
                         }
+
+                        .photoCarusell {
+                            max-width: 100%;
+                        }
                     }
                 }
 
                 .galleryGrid {
                     width: 100%;
-                    gap: 1rem;
-                    max-width: 100vw;
+                    gap: .5rem;
+                    max-width: 100%;
                     padding: 0 1rem;
+                    flex-direction: column;
 
                     .imagesFramed {
                         display: flex;
                         flex-direction: column;
-                        min-height: 60vh;
                         height: auto;
                         max-width: 100%;
                         width: 100%;
                         gap: .5rem;
+                        max-height: 100%;
 
                         .imageCont {
-                            max-height: 50%;
+
+                            aspect-ratio: 16/9;
+                            width: 100%;
+                            height: 100%;
 
                             img {
 
                                 width: 100%;
-                                height: 30vh;
+                                aspect-ratio: 16/9;
                                 object-fit: cover;
                             }
                         }
@@ -2404,11 +2436,12 @@ blue {
                         .imageCont {
                             max-height: 50%;
                             width: 100%;
+                            aspect-ratio: 16/9;
 
                             img {
 
                                 width: 100%;
-                                height: 30vh;
+
                                 object-fit: cover;
                             }
                         }
@@ -2497,9 +2530,9 @@ blue {
                     width: 100%;
                     transition: opacity 0 ease-in-out, transform 0s ease-in-out;
                     background-color: $Main_White;
-                     padding: .75rem 0.25rem;
-                     border-bottom: $Main_Accent 1px solid;
-                    
+                    padding: .75rem 0.25rem;
+                    border-bottom: $Main_Accent 1px solid;
+
 
                     h2 {
                         color: $Main_Accent;
@@ -2611,20 +2644,51 @@ blue {
         .bottomSection {
             width: 100%;
             padding: 0 1rem;
+            gap: 3rem;
 
-            .myExp {
+            .profPro {
+                width: 100%;
+                padding-top: 3rem;
+                gap: 1rem;
+
                 .centerFrame {
-                    gap: 1rem;
                     flex-direction: column;
+                    gap: 1rem;
 
-                    .side {
+                    .leftSide {
+                        max-width: 100%;
+                    }
+
+                    .rightSide {
+                        max-width: 100%;
                         gap: 1rem;
+
+                        .cta {
+                            width: 100%;
+                            justify-self: left;
+                            padding-bottom: 4rem;
+
+                            .button {
+                                width: 100%;
+                                display: flex;
+                                justify-content: flex-start;
+
+                                .butLetsWork {
+                                    width: 100%;
+                                    align-items: center;
+                                    justify-content: center;
+                                }
+                            }
+                        }
                     }
                 }
             }
 
+
             .tools {
                 padding-bottom: 2rem;
+                padding-top: 0;
+                gap: 1rem;
 
                 .titles {
                     flex-direction: column;
@@ -2632,6 +2696,16 @@ blue {
                 }
 
                 .programSect {
+                    gap: 0.5rem;
+
+                    .bottomDiv {
+                        .skills {
+                            gap: 0.5rem;
+                        }
+
+                    }
+
+
                     .programs {
 
 
@@ -2687,7 +2761,7 @@ blue {
             .cta {
                 width: 100%;
                 justify-self: left;
-                padding-bottom: 4rem;
+                padding-bottom: 4.5rem;
 
                 .button {
                     width: 100%;
@@ -2704,40 +2778,41 @@ blue {
         }
 
         .black {
-            .profPro {
-                width: 100%;
-                padding: 0 1rem;
+            padding-top: 0;
+
+            .myExp {
+                padding-top: 4.5rem;
+                padding-bottom: 0;
+                gap: 1rem;
 
                 .centerFrame {
+                    gap: 1rem;
                     flex-direction: column;
 
-                    .leftSide {
-                        max-width: 100%;
-                    }
-
-                    .rightSide {
-                        max-width: 100%;
-
-                        .cta {
-                            width: 100%;
-                            justify-self: left;
-                            padding-bottom: 4rem;
-
-                            .button {
-                                width: 100%;
-                                display: flex;
-                                justify-content: flex-start;
-
-                                .butLetsWork {
-                                    width: 100%;
-                                    align-items: center;
-                                    justify-content: center;
-                                }
-                            }
-                        }
+                    .side {
+                        gap: 1rem;
                     }
                 }
             }
+
+            .cta {
+                width: 100%;
+                justify-self: left;
+
+
+                .button {
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-start;
+
+                    .butLetsWork {
+                        width: 100%;
+                        align-items: center;
+                        justify-content: center;
+                    }
+                }
+            }
+
         }
 
 
