@@ -18,15 +18,10 @@ const App = () => {
       <div className="topFinal">
         <TopFinal />
       </div>
-
-
-
-
-
       <ProjectHigh />
       <HomeMore />
 
-<MoreProjects />
+      <MoreProjects />
       <Footer />
     </div>
   )
