@@ -4,7 +4,7 @@ export const projectsData = [
     {
         high: true,
         id: "ux-website",
-        title: "Mobile Exchange App",
+        title: "University Exchange App",
         subtitle: "A UX/ UI project fully functional in Figma",
         projectColor: "#06a132",
         skills: ["UX / UI", "Web Design", "Prototyping"],
@@ -30,7 +30,7 @@ export const projectsData = [
         highImage: "/portfolio/projectImages/exchange/High.webp",
         images: {
 
-            productTop: "/portfolio/projectImages/exchange/Image (1).webp",
+            productTop: "/portfolio/projectImages/exchange/High.webp",
       
 
             productImage: "/portfolio/projectImages/exchange/Top.webp",
