@@ -30,10 +30,10 @@ const HomeMore = () => {
                             <div className="expItem"><div className="titlesExp"><h3>Bachellors Degree in Graphic Design</h3><p>Escuela Superior de Diseño de Madrid</p></div>
                                 <div className="text">
                                     <li><b>Brand Identity</b>, Editorial & Layout Design, Print Production, Motion Graphics (After Effects), 3D
-                      Modeling (Blender), and <b>Digital Design</b> (Figma, HTML5, CSS/SASS, JavaScript).</li>
+                                        Modeling (Blender), and <b>Digital Design</b> (Figma, HTML5, CSS/SASS, JavaScript).</li>
                                     <li>Executed <b>end-to-end</b> visual communication projects from market research and concept
-                      ideation through final artworking, pre-press preparation, and production.</li>
-                                   
+                                        ideation through final artworking, pre-press preparation, and production.</li>
+
                                 </div>
                             </div>
                             <div className="expItem hide"><div className="titlesExp"><h3>VI Design Award Anfaco-Fundación Banco Sabadell</h3><p>Finalist</p></div> <div className="text">
@@ -56,25 +56,23 @@ const HomeMore = () => {
                     <div className="phase"><h3>1. Empathize</h3><p>Conduct <b>research</b> to understand the <b>problems</b> affecting users</p>
                     </div>
 
-                    <div className="phase phoneShow"><h3>2.  Define</h3><p>Analyze insight and results to <b>clarify</b> the challenge</p>
+                    <div className="phase"><h3>2.  Define</h3><p>Analyze insight and results to <b>clarify</b> the challenge</p>
                     </div>
 
                     <div className="phase"><h3>3.  Ideate</h3><p>Brainstorm innovative <b>solutions</b> to the problem at hand</p>
                     </div>
 
-                    <div className="phase phoneHide"><h3>5.  Implement</h3><p>Turn those test and prototypes into functioning <b>products</b></p>
-                    </div>
 
 
-                    <div className="phase phoneHide"><h3>2.  Define</h3><p>Analyze insight and results to <b>clarify</b> the challenge</p>
-                    </div>
+
+
 
 
 
                     <div className="phase"><h3>4. Prototyping</h3><p>Build a <b>prototype</b> while constantly testing it and refining based on <b>feedback</b></p>
                     </div>
 
-                    <div className="phase phoneShow"><h3>5.  Implement</h3><p>Turn those test and prototypes into functioning <b>products</b></p>
+                    <div className="phase "><h3>5.  Implement</h3><p>Turn those test and prototypes into functioning <b>products</b></p>
                     </div>
                 </ul>
             </section>

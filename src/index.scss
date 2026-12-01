@@ -8,7 +8,7 @@
 
 //Color Variables
 $Main_Black: #101011;
-$Main_White: #fafafa;
+$Main_White: #f5f5f7;
 $Side_LightGray: #ebebeb;
 $Side_DarkGray: #3e3e3e;
 $backgroundBlack: #141414;
@@ -24,6 +24,19 @@ $Main_Gap: 1rem;
 $Small_Gap: .5rem;
 $Big_Gap: 2rem;
 $Pad_Section: 6rem;
+
+$Section_Page: 6rem;
+
+
+$IWillDie: .25rem;
+$BestFriends: .5rem;
+$CloseFriends: 1rem;
+$Friends: 1.5rem;
+$CasualFriends: 2rem;
+$Acuantaince: 4rem;
+$Distant: 5rem;
+$Unknownk: 8rem;
+
 
 * {
     border: 0px solid tomato;
@@ -289,7 +302,7 @@ span {
             align-items: center;
 
             .navItems {
-                gap: 2rem;
+                gap: $CasualFriends;
                 display: flex;
                 align-items: center;
 
@@ -359,12 +372,12 @@ span {
         .centerFrame {
 
             max-width: 76%;
-            gap: 2rem;
+
             color: $Main_Black;
             display: flex;
 
             min-height: 100vh;
-            padding-top: 4rem;
+            padding-top: $Acuantaince;
             background-color: $Main_White;
             align-items: center;
             justify-content: center;
@@ -374,12 +387,12 @@ span {
 
             .heightFrame {
                 display: flex;
-                gap: 2rem;
+                gap: $CasualFriends;
 
                 .leftFrame {
                     display: flex;
                     flex-direction: column;
-                    gap: 4rem;
+                    gap: $Acuantaince;
                     max-width: 50%;
                     width: 100%;
 
@@ -393,7 +406,7 @@ span {
                     .textFrame {
                         display: flex;
                         flex-direction: column;
-                        gap: .5rem;
+                        gap: $IWillDie;
 
 
                         h1 {
@@ -486,29 +499,27 @@ span {
         flex-direction: column;
         position: sticky;
 
-        padding: 8rem 0;
-        gap: 10rem;
+        gap: $Unknownk;
         display: flex;
-        flex-direction: column;
         background-color: $Side_LightGray;
-
+        padding-top: $Unknownk;
 
         .quote {
             width: 76%;
             align-items: center;
-            justify-self: center;
+
             align-self: center;
             display: flex;
-            align-items: center;
             flex-direction: column;
-            justify-content: center;
+            padding: $Acuantaince 0;
+
 
             gap: 1rem;
-            min-height: 45vh;
+
 
             h1 {
-                width: 80%;
-                text-align: center;
+                width: 100%;
+
                 align-items: center;
                 justify-self: center;
 
@@ -525,10 +536,10 @@ span {
                 list-style-type: none;
                 display: flex;
                 width: 100%;
-                align-self: flex-end;
-                justify-content: center;
-                text-align: center;
 
+                justify-content: end;
+
+                text-align: end;
                 // list-style-type: ' ';
             }
         }
@@ -539,13 +550,13 @@ span {
             justify-self: center;
             display: flex;
             flex-direction: column;
-            gap: 2rem;
+            gap: $Friends;
 
             .titles {}
 
             .centerFrame {
                 display: flex;
-                gap: 4rem;
+                gap: $CasualFriends;
 
                 .imgFrame {
                     width: 44%;
@@ -562,19 +573,20 @@ span {
                     display: flex;
                     flex-direction: column;
                     width: 60%;
-                    gap: 4rem;
+                    gap: $Distant;
 
                     .expList {
                         display: flex;
                         flex-direction: column;
-                        gap: 2.25rem;
+                        gap: $Friends;
 
                         .expItem {
                             display: flex;
                             flex-direction: column;
+                            gap: $BestFriends;
 
                             .titlesExp {
-                                padding-bottom: 1rem;
+
 
                                 h3 {}
                             }
@@ -606,29 +618,31 @@ span {
 
             display: flex;
             flex-direction: column;
-            gap: 4rem;
-            padding-bottom: 9rem;
-            padding-top: 6rem;
+            gap: $CloseFriends;
+            padding-bottom: $Unknownk;
+
 
             justify-content: center;
 
-            .titles {}
+            .titles {
+                text-align: end;
+            }
 
             .phases {
                 display: flex;
-                flex-wrap: wrap;
+
                 flex-direction: row;
-                align-items: center;
-                justify-content: center;
+                flex-direction: column;
+
                 width: 100%;
-                gap: 3rem;
-                row-gap: 1rem;
+                gap: $CloseFriends;
+
 
                 .phase {
-                    gap: .5rem;
+
                     display: flex;
                     flex-direction: column;
-                    max-width: 30%;
+
 
                     &:hover {
                         accent {
@@ -662,8 +676,9 @@ span {
         min-height: 100vh;
         display: flex;
         flex-direction: column;
-        padding-top: 6rem;
-        border-top: 4px solid $Main_Accent;
+        padding-top: $Unknownk;
+        padding-bottom: $Unknownk;
+        gap: $Friends;
 
 
         .topText {
@@ -672,7 +687,7 @@ span {
             flex-direction: column;
             align-self: center;
             justify-self: center;
-            gap: .5rem;
+
         }
 
         .ProjectsFrame {
@@ -680,13 +695,12 @@ span {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             grid-template-rows: repeat(12, 1fr);
-            grid-column-gap: 2rem;
-            grid-row-gap: 2rem;
+            gap: $CasualFriends;
             width: 76%;
             align-self: center;
             justify-self: center;
 
-            padding: 2rem 0rem 12rem 0rem;
+
             grid-template-areas:
                 "div1 div2"
                 "div1 div2"
@@ -708,14 +722,14 @@ span {
                 justify-content: end;
                 text-decoration: none;
                 color: $Main_White;
-                background-color: $Main_Black;
+                background-color: $Main_White;
                 width: 100%;
                 height: 100%;
                 overflow: hidden;
                 position: relative;
 
                 box-sizing: border-box;
-                transition: all .1s ease-in;
+                transition: all .1s ease-out;
 
 
                 //Animacion ajustes
@@ -742,29 +756,48 @@ span {
                     background-size: cover;
                     background-position: center;
                     background-repeat: no-repeat;
-                    transition: transform .3s ease-in-out;
+                    transition: transform .1s ease-out;
                     z-index: 1;
                 }
 
                 .textContainer {
-                    opacity: 0;
-                    transform: translateY(1.25rem);
+
+                    transform: translateY(20rem);
                     position: relative;
                     z-index: 2;
                     width: 100%;
                     padding: 2.5rem 2rem;
                     background-color: $Main_Accent;
 
-                    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+                    transition: opacity 0.1s ease-out, transform 0.1s ease-out;
 
                     display: flex;
                     flex-direction: column;
+                    gap: $CloseFriends;
+
+                    .titles {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 0;
+                    }
+
+                    .skillsFrame {
+                        display: flex;
+                        gap: $Friends;
+
+                      
+                        .skills {
+                            background-color: $Main_White;
+                            padding: .25rem 1.25rem .125rem;
+                            color: $Main_Accent;
+                        }
+                    }
 
                 }
 
                 &:hover {
                     .imageContainer {
-                        transform: scale(1.05);
+                        transform: translateY(-1rem);
 
 
                     }
@@ -785,7 +818,7 @@ span {
 
         .div1 {
             grid-area: div1;
-            min-height: 90vh;
+            min-height: 70vh;
 
         }
 
@@ -823,8 +856,10 @@ span {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    padding-top: $Pad_Section;
+    padding-top: $Unknownk;
     border-top: .25rem solid $Main_Accent;
+    gap: $Friends;
+    padding-bottom: $Unknownk;
 
 
     .topText {
@@ -833,18 +868,18 @@ span {
         flex-direction: column;
         align-self: center;
         justify-self: center;
-        gap: .5rem;
+        gap: $IWillDie;
     }
 
     .ProjectsFrame {
 
         display: flex;
         flex-direction: column;
-        grid-row-gap: 2rem;
         width: 76%;
         align-self: center;
         justify-self: center;
-        padding: 2rem 0rem 6rem 0rem;
+        gap: $CasualFriends;
+
 
 
         .ProjectClick {
@@ -857,7 +892,11 @@ span {
             width: 100%;
             overflow: hidden;
             min-height: 40vh;
-            transition: all .1s ease-in;
+            max-height: 40vh;
+            transition: all .1s ease-out;
+            opacity: 1;
+            transform: translateY(0);
+
 
 
             &:focus {
@@ -867,7 +906,7 @@ span {
             &:hover {
 
 
-                transition: all .2s ease-in-out;
+                transition: all .1s ease-out;
             }
 
             .imageContainer {
@@ -879,29 +918,27 @@ span {
                 background-size: cover;
                 background-position: center;
                 background-repeat: no-repeat;
-                transition: transform .2s ease-in-out;
+                transition: transform .1s ease-out;
                 z-index: 1;
-                background-color: $Main_Accent;
+                background-color: $Main_White;
             }
 
             .textContainer {
-                opacity: 0;
-                transform: translateX(-3.25rem);
+                opacity: 1;
+                transform: translateX(-38rem);
                 position: relative;
                 z-index: 2;
                 width: 40%;
                 padding: 2.5rem 2rem;
                 background-color: $Main_Accent;
                 justify-content: space-between;
-
-                transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
-
+                transition: transform 0.1s ease-out;
                 display: flex;
                 flex-direction: column;
 
                 .skillsFrame {
                     display: flex;
-                    gap: 1.5rem;
+                    gap: $Friends;
 
                     justify-content: space-between;
 
@@ -918,8 +955,8 @@ span {
 
             &:hover {
                 .imageContainer {
-                    transform: scale(1.05);
-                    transform: translateX(4.25rem);
+
+                    transform: translateX(8rem);
 
 
                 }
@@ -934,16 +971,14 @@ span {
     }
 
     //ANIMACION DE ARRIBA PROYECTOS
-    .ProjectsFrame.visible .ProjectClick {
-        animation: slideUpFade 0.8s ease-out forwards;
-    }
 
 
 }
 
 .contProjects {
 
-    padding-top: 4rem;
+    padding-top: $Unknownk;
+    border-top: 0px;
 }
 
 
@@ -1317,7 +1352,7 @@ span {
         display: flex;
 
         justify-content: space-between;
-        padding: 4rem 6rem;
+        padding: $Distant $Unknownk;
         width: 100%;
         justify-self: center;
         border-top: .5rem solid $Main_Accent;
@@ -1799,14 +1834,16 @@ span {
     color: $Main_White;
     background-color: $backgroundBlack;
     z-index: 2;
+    padding-bottom: $Distant;
+
 
 
     .textContainer {
         display: flex;
         flex-direction: column;
-        gap: .5rem;
 
-        padding: 4rem 2rem .5rem 6rem;
+
+        padding: $Acuantaince $Unknownk 0 $Unknownk;
         border-top: 4px solid white;
 
     }
@@ -1818,11 +1855,11 @@ span {
     .moreProjects {
         display: flex;
         overflow-x: hidden;
-        padding: 1rem 6rem 6rem 6rem;
+        padding: $CloseFriends $Unknownk;
 
         color: $Main_White;
         width: 100%;
-        gap: 2rem;
+        gap: $CasualFriends;
         overflow-x: scroll;
         cursor: grab;
         scrollbar-width: none;
@@ -1851,9 +1888,14 @@ span {
             text-decoration: none;
 
             border: 1px solid $backgroundBlack;
+            transition: all .1s ease-out;
 
             &:hover {
-                border: 1px solid $Side_LightGray;
+
+                transform: translateY(-1rem);
+                transition: all .1s ease-out;
+
+
             }
 
             .projectMoreTexts {

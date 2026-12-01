@@ -33,16 +33,13 @@ const ProjectHigh = () => {
         <h2>My Best Projects</h2>
         <h4>Explore my most recent projects</h4>
       </div>
-      <div className={`ProjectsFrame ${isVisible ? 'visible' : ''}`}>
+      <div className="ProjectsFrame">
         {highProjects.map((project, index) => (
           <Link
             key={project.id}
             to={`/proyecto/${project.id}`}
             className={`ProjectClick div${index + 1}`}
-            style={{
-              // Multiplicamos el índice por 0.15s para crear el efecto cascada
-              animationDelay: `${index * 0.15}s`,
-            }}
+
           >
             <div
               className="imageContainer"

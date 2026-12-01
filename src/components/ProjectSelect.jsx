@@ -45,9 +45,18 @@ const ProjectSelect = () => {
             }}></div>
 
             <div className="textContainer">
-              <h2>{project.title}</h2>
-              <h5>{project.subtitle}</h5>
+              <div className="titles">
+                <h2>{project.title}</h2>
+                <h5>{project.subtitle}</h5>
+              </div>
+
+              <div className="skillsFrame phoneHide">
+                {project.skills.map((skill, index) => (
+                  <h5 key={index} className="skills">{skill}</h5>
+                ))}
+              </div>
             </div>
+
           </Link>
         ))}
 
