@@ -2894,18 +2894,22 @@ span {
 
             .black {
                 padding-top: 0;
+              
 
                 .myExp {
+                    padding: 0 1rem;
                     padding-top: 4.5rem;
                     padding-bottom: 0;
-                    gap: 1rem;
+                    gap: 1.5rem;
+                    width: 100%;
+                    
 
                     .centerFrame {
-                        gap: 1rem;
+                        gap: 2.5rem;
                         flex-direction: column;
 
                         .side {
-                            gap: 1rem;
+                            gap: 2.5rem;
                         }
                     }
                 }
