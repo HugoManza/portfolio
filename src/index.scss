@@ -39,7 +39,7 @@ $Unknownk: 8rem;
 
 
 * {
-    border: 0px solid tomato;
+    border: 1px solid tomato;
 }
 
 html {}
@@ -536,8 +536,10 @@ span {
                 list-style-type: none;
                 display: flex;
                 width: 100%;
-
+padding: 0;
                 justify-content: end;
+                    line-height:normal;
+    margin-left:0;
 
                 text-align: end;
                 // list-style-type: ' ';
@@ -854,9 +856,7 @@ span {
             grid-area: div7;
         }
 
-        .div8 {
-            grid-area: div8;
-        }
+       
     }
 
     .ProjectsHigh {
@@ -1996,9 +1996,10 @@ span {
     blue {
         color: $Main_Accent;
     }
-}
 
-@media (max-width: 828px) {
+
+
+    @media (max-width: 828px) {
 
     .phoneHide {
         display: none !important;
@@ -2191,14 +2192,14 @@ span {
 
         .quote {
             width: 100%;
-            padding: 0 1rem;
+          
             display: flex;
 
             max-width: 100%;
             gap: .25rem;
             min-height: 40vh;
             justify-content: center;
-            align-items: baseline;
+           padding: 0 1rem;
 
 
 
@@ -2211,13 +2212,11 @@ span {
             }
 
             li {
-                align-items: end;
-                justify-content: end;
-
+               
                 h4 {
-                    width: 80%;
-                    text-align: right;
-                    align-self: flex-end;
+                    width: 100%;
+                    text-align: left;
+                  
                 }
             }
 
@@ -2941,3 +2940,5 @@ span {
         display: none !important;
     }
 }
+}
+
