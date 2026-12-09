@@ -676,7 +676,7 @@ span {
         min-height: 100vh;
         display: flex;
         flex-direction: column;
-
+        padding-top: $Unknownk;
         padding-bottom: $Unknownk;
         gap: $Friends;
 
@@ -714,7 +714,7 @@ span {
                 "div7 div5"
                 "div7 div8"
                 "div7 div8";
-             
+
 
 
             .ProjectClick {
@@ -825,7 +825,7 @@ span {
 
         .div1 {
             grid-area: div1;
-           min-height: 60vh;
+            min-height: 60vh;
 
 
         }
@@ -988,11 +988,7 @@ span {
 
     }
 
-    .contProjects {
 
-        padding-top: $Unknownk;
-        border-top: 0px;
-    }
 
 
 
@@ -2180,173 +2176,177 @@ span {
 
         }
 
-        .container {
 
-            .topFinal {
+
+
+
+
+
+
+        .homeMore {
+            width: 100%;
+            gap: 3rem;
+            padding-bottom: 6rem;
+            padding-top: 0rem;
+
+            .quote {
                 width: 100%;
+                padding: 0 1rem;
+                display: flex;
+
+                max-width: 100%;
+                gap: .25rem;
+                min-height: 40vh;
+                justify-content: center;
+                align-items: baseline;
+
+
+
+                h1 {
+                    height: 100%;
+                    width: 100%;
+                    text-align: left;
+
+                    gap: 0;
+                }
+
+                li {
+                    align-items: end;
+                    justify-content: end;
+
+                    h4 {
+                        width: 80%;
+                        text-align: right;
+                        align-self: flex-end;
+                    }
+                }
+
+            }
+
+            .experience {
+                width: 100%;
+                padding: 0 1rem;
+                gap: 1rem;
 
                 .centerFrame {
                     flex-direction: column;
-                    gap: 2rem;
-                    max-width: 100%;
-                    padding: 0 1rem;
-                    justify-content: center;
-                    align-items: center;
+                    gap: .75rem;
 
-                    .heightFrame {
+                    .imgFrame {
+                        width: 100%;
+                    }
 
+                    .rightSide {
+                        width: 100%;
+                        gap: 2rem;
 
+                        .expList {
+                            gap: 1rem;
 
-                        .leftFrame {
-                            max-width: 100%;
-                            width: 100%;
-                            gap: 2rem;
-
-                            .textFrame {
-                                width: 100%;
-                                gap: 1rem;
-                            }
-
-                            .ctaButton {
-                                width: 100%;
-                                justify-content: center;
+                            .expItem {
+                                .titlesExp {
+                                    padding-bottom: .5rem;
+                                }
                             }
                         }
+                    }
 
-                        .imageCont {
-                            display: none;
+                    .ctaButton {
+                        width: 100%;
+                        align-items: center;
+
+                        a {
+                            justify-content: center;
+                            width: 100%;
                         }
                     }
                 }
             }
 
-            .homeMore {
+            .designSyst {
                 width: 100%;
-                gap: 3rem;
-                padding-bottom: 6rem;
-                padding-top: 0rem;
+                padding: 0 1rem;
+                gap: 1rem;
 
-                .quote {
-                    width: 100%;
-                    padding: 0 1rem;
-                    display: flex;
+                .phases {
+                    flex-direction: column;
+                    gap: .75rem;
 
-                    max-width: 100%;
-                    gap: .25rem;
-                    min-height: 40vh;
-                    justify-content: center;
-                    align-items: baseline;
-
-
-
-                    h1 {
-                        height: 100%;
-                        width: 100%;
-                        text-align: left;
-
-                        gap: 0;
+                    .phase {
+                        max-width: 100%;
                     }
-
-                    li {
-                        align-items: end;
-                        justify-content: end;
-
-                        h4 {
-                            width: 80%;
-                            text-align: right;
-                            align-self: flex-end;
-                        }
-                    }
-
                 }
+            }
 
-                .experience {
-                    width: 100%;
-                    padding: 0 1rem;
-                    gap: 1rem;
+        }
 
-                    .centerFrame {
-                        flex-direction: column;
-                        gap: .75rem;
+        .topFinal {
+            width: 100%;
 
-                        .imgFrame {
+            .centerFrame {
+                flex-direction: column;
+                gap: 2rem;
+                max-width: 100%;
+                padding: 0 1rem;
+                justify-content: center;
+                align-items: center;
+
+                .heightFrame {
+
+
+
+                    .leftFrame {
+                        max-width: 100%;
+                        width: 100%;
+                        gap: 2rem;
+
+                        .textFrame {
                             width: 100%;
-                        }
-
-                        .rightSide {
-                            width: 100%;
-                            gap: 2rem;
-
-                            .expList {
-                                gap: 1rem;
-
-                                .expItem {
-                                    .titlesExp {
-                                        padding-bottom: .5rem;
-                                    }
-                                }
-                            }
+                            gap: 1rem;
                         }
 
                         .ctaButton {
                             width: 100%;
-                            align-items: center;
-
-                            a {
-                                justify-content: center;
-                                width: 100%;
-                            }
+                            justify-content: center;
                         }
                     }
-                }
 
-                .designSyst {
-                    width: 100%;
-                    padding: 0 1rem;
-                    gap: 1rem;
-
-                    .phases {
-                        flex-direction: column;
-                        gap: .75rem;
-
-                        .phase {
-                            max-width: 100%;
-                        }
+                    .imageCont {
+                        display: none;
                     }
                 }
+            }
+        }
 
+        .Projects {
+
+            gap: 1rem;
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+
+            .topText {
+                width: 100%;
+                padding: 0 1rem;
+                gap: .25rem;
             }
 
-            .Projects {
-                padding-top: 4rem;
-                gap: 1rem;
+            .ProjectsFrame {
+                padding: 0rem 1rem;
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                gap: .75rem;
 
-                padding-bottom: 6rem;
+                .ProjectClick {
 
-                .topText {
-                    width: 100%;
-                    padding: 0 1rem;
-                    gap: .25rem;
-                }
-
-                .ProjectsFrame {
-                    padding: 0rem 1rem;
-                    display: flex;
-                    flex-direction: column;
-                    width: 100%;
-                    gap: .75rem;
-
-                    .ProjectClick {
-
-                        min-height: 55vh;
+                    min-height: 55vh;
 
 
-                        .textContainer {
-                            padding: 1.5rem 1rem;
+                    .textContainer {
+                        padding: 1.5rem 1rem;
 
-                            align-content: end;
-                            justify-content: end;
-                        }
+                        align-content: end;
+                        justify-content: end;
                     }
                 }
             }
@@ -2829,7 +2829,7 @@ span {
                                 max-width: 3rem;
 
                                 img {
-                                    max-width: 3rem;
+                                    max-width: 2.75rem;
                                 }
 
                                 &:hover {

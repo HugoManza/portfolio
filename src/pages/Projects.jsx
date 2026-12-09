@@ -9,7 +9,7 @@ import { projectsData } from '../data/projectsData'
 
 const Projects = () => {
     return (
-        <div className="container contProjects">
+        <div className="container">
             <Header />
 
 
