@@ -536,10 +536,10 @@ span {
                 list-style-type: none;
                 display: flex;
                 width: 100%;
-padding: 0;
+                padding: 0;
                 justify-content: end;
-                    line-height:normal;
-    margin-left:0;
+                line-height: normal;
+                margin-left: 0;
 
                 text-align: end;
                 // list-style-type: ' ';
@@ -856,7 +856,7 @@ padding: 0;
             grid-area: div7;
         }
 
-       
+
     }
 
     .ProjectsHigh {
@@ -1450,12 +1450,16 @@ padding: 0;
                 .box {
                     margin-top: 6rem;
                     display: flex;
-                    max-width: 40%;
+                    min-width: 40%;
+
+                    max-width: min-content;
                     background-color: $Main_White;
                     padding: 1rem 2rem;
                     flex-direction: column;
                     gap: 1rem;
                     border: 4px solid;
+
+
 
 
                 }
@@ -1851,7 +1855,7 @@ padding: 0;
             display: flex;
             flex-direction: column;
 
-
+            min-width: fit-content;
             padding: $Acuantaince $Unknownk 0 $Unknownk;
             border-top: 4px solid white;
 
@@ -1890,12 +1894,15 @@ padding: 0;
                 max-width: 40%;
                 width: 100%;
                 height: 40vh;
+                
                 align-content: end;
                 padding: 0rem;
                 user-select: none;
                 -webkit-user-drag: none;
                 text-decoration: none;
-
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
                 border: 1px solid $backgroundBlack;
                 transition: all .1s ease-out;
 
@@ -1909,6 +1916,8 @@ padding: 0;
 
                 .projectMoreTexts {
                     width: 100%;
+                    min-width: min-content;
+                    height: min-content;
                     padding: 2rem;
                     background: linear-gradient(to top, $Main_Black, transparent);
 
@@ -2001,944 +2010,943 @@ padding: 0;
 
     @media (max-width: 828px) {
 
-    .phoneHide {
-        display: none !important;
-    }
-
-    .phoneShow {
-        display: flex !important;
-    }
-
-    body {}
-
-    h1 {
-        font-size: 2.25rem;
-        line-height: normal;
-    }
-
-    h2 {
-        font-size: 2rem;
-        line-height: 2rem;
-    }
-
-    h3 {
-        font-size: 1.5rem;
-    }
-
-    h4 {
-        font-size: 1.5rem;
-    }
-
-    h5 {
-        font-size: 1.125rem;
-    }
-
-    h7 {
-        font-size: 2.5rem;
-    }
-
-    p {
-        font-size: 1.25rem;
-        font-weight: 300;
-        line-height: 130%;
-    }
-
-    li {
-        font-size: 1.25rem;
-    }
-
-    .phoneShow {
-        display: flex;
-    }
-
-
-
-    //------------------------------------------------------------------
-    //EMPIEZA AQUI EL DISEÑO
-
-    .header {
-        padding: 1rem 1rem;
-        border-radius: 0;
-        align-items: center;
-
-        .headerFrame {
-            width: 100%;
-
-            .logoDesktop {
-                display: none;
-            }
-
-            .logoPhone {
-                display: flex;
-            }
-
-            .logo {
-                font-size: rem;
-            }
-
-            .nav {
-                align-items: center;
-
-                .navItems {
-                    display: none;
-
-                    .navButton {
-                        font-size: .75rem;
-                        padding: 0 0.25rem;
-                    }
-                }
-
-                .mobileMenu {
-                    display: flex;
-                }
-            }
-
-            .menuPhone {
-                display: flex;
-                flex-direction: column;
-                width: 100vw;
-
-                background-color: $Main_White;
-                position: absolute;
-                top: -100vh;
-                left: -.1px;
-                padding-top: 1rem;
-                min-height: 100vh;
-                height: 100vh;
-                padding-right: 1rem;
-                padding-left: 1rem;
-                animation: SlideOutTop 0.1s ease-in-out forwards;
-
-
-
-                .mobileMenu {
-                    display: flex;
-                    align-content: center;
-                    width: 100%;
-                    justify-content: right;
-                    padding: 1rem 0;
-                    padding-bottom: 1rem;
-
-
-                }
-
-                .navButton {
-                    height: 4rem;
-                    justify-items: center;
-                    align-content: center;
-                    border-top: 1px solid $Side_LightGray;
-
-                    &:hover {
-                        background-color: $Main_Accent;
-                    }
-
-
-                }
-
-                .navContact {
-                    border-bottom: 1px solid $Side_LightGray;
-                }
-
-
-
-
-            }
-
-            .open {
-                display: flex;
-                animation: SlideFromTop 0.2s ease-in-out forwards;
-                top: 0;
-            }
-        }
-    }
-
-    .footer {
-
-        .footerFrame {
-            padding: 2rem 1rem;
-
-            .logoDesktop {
-                display: none;
-            }
-
-            .logoPhone {
-
-                display: flex;
-            }
-
-            .mail {
-                display: none;
-            }
-
-            .socialLinks {
-                gap: 1rem;
-            }
+        .phoneHide {
+            display: none !important;
         }
 
-    }
+        .phoneShow {
+            display: flex !important;
+        }
 
+        body {}
 
+        h1 {
+            font-size: 2.25rem;
+            line-height: normal;
+        }
 
+        h2 {
+            font-size: 2rem;
+            line-height: 2rem;
+        }
 
+        h3 {
+            font-size: 1.5rem;
+        }
 
+        h4 {
+            font-size: 1.5rem;
+        }
 
+        h5 {
+            font-size: 1.125rem;
+        }
 
+        h7 {
+            font-size: 2.5rem;
+        }
 
-    .homeMore {
-        width: 100%;
-        gap: 3rem;
-        padding-bottom: 6rem;
-        padding-top: 0rem;
+        p {
+            font-size: 1.25rem;
+            font-weight: 300;
+            line-height: 130%;
+        }
 
-        .quote {
-            width: 100%;
-          
+        li {
+            font-size: 1.25rem;
+        }
+
+        .phoneShow {
             display: flex;
-
-            max-width: 100%;
-            gap: .25rem;
-            min-height: 40vh;
-            justify-content: center;
-           padding: 0 1rem;
-
-
-
-            h1 {
-                height: 100%;
-                width: 100%;
-                text-align: left;
-
-                gap: 0;
-            }
-
-            li {
-               
-                h4 {
-                    width: 100%;
-                    text-align: left;
-                  
-                }
-            }
-
         }
 
-        .experience {
-            width: 100%;
-            padding: 0 1rem;
-            gap: 1rem;
 
-            .centerFrame {
-                flex-direction: column;
-                gap: .75rem;
 
-                .imgFrame {
-                    width: 100%;
-                }
+        //------------------------------------------------------------------
+        //EMPIEZA AQUI EL DISEÑO
 
-                .rightSide {
-                    width: 100%;
-                    gap: 2rem;
-
-                    .expList {
-                        gap: 1rem;
-
-                        .expItem {
-                            .titlesExp {
-                                padding-bottom: .5rem;
-                            }
-                        }
-                    }
-                }
-
-                .ctaButton {
-                    width: 100%;
-                    align-items: center;
-
-                    a {
-                        justify-content: center;
-                        width: 100%;
-                    }
-                }
-            }
-        }
-
-        .designSyst {
-            width: 100%;
-            padding: 0 1rem;
-            gap: 1rem;
-
-            .phases {
-                flex-direction: column;
-                gap: .75rem;
-
-                .phase {
-                    max-width: 100%;
-                }
-            }
-        }
-
-    }
-
-    .topFinal {
-        width: 100%;
-
-        .centerFrame {
-            flex-direction: column;
-            gap: 2rem;
-            max-width: 100%;
-            padding: 0 1rem;
-            justify-content: center;
+        .header {
+            padding: 1rem 1rem;
+            border-radius: 0;
             align-items: center;
 
-            .heightFrame {
+            .headerFrame {
+                width: 100%;
+
+                .logoDesktop {
+                    display: none;
+                }
+
+                .logoPhone {
+                    display: flex;
+                }
+
+                .logo {
+                    font-size: rem;
+                }
+
+                .nav {
+                    align-items: center;
+
+                    .navItems {
+                        display: none;
+
+                        .navButton {
+                            font-size: .75rem;
+                            padding: 0 0.25rem;
+                        }
+                    }
+
+                    .mobileMenu {
+                        display: flex;
+                    }
+                }
+
+                .menuPhone {
+                    display: flex;
+                    flex-direction: column;
+                    width: 100vw;
+
+                    background-color: $Main_White;
+                    position: absolute;
+                    top: -100vh;
+                    left: -.1px;
+                    padding-top: 1rem;
+                    min-height: 100vh;
+                    height: 100vh;
+                    padding-right: 1rem;
+                    padding-left: 1rem;
+                    animation: SlideOutTop 0.1s ease-in-out forwards;
 
 
 
-                .leftFrame {
-                    max-width: 100%;
-                    width: 100%;
-                    gap: 2rem;
-
-                    .textFrame {
+                    .mobileMenu {
+                        display: flex;
+                        align-content: center;
                         width: 100%;
-                        gap: 1rem;
+                        justify-content: right;
+                        padding: 1rem 0;
+                        padding-bottom: 1rem;
+
+
+                    }
+
+                    .navButton {
+                        height: 4rem;
+                        justify-items: center;
+                        align-content: center;
+                        border-top: 1px solid $Side_LightGray;
+
+                        &:hover {
+                            background-color: $Main_Accent;
+                        }
+
+
+                    }
+
+                    .navContact {
+                        border-bottom: 1px solid $Side_LightGray;
+                    }
+
+
+
+
+                }
+
+                .open {
+                    display: flex;
+                    animation: SlideFromTop 0.2s ease-in-out forwards;
+                    top: 0;
+                }
+            }
+        }
+
+        .footer {
+
+            .footerFrame {
+                padding: 2rem 1rem;
+
+                .logoDesktop {
+                    display: none;
+                }
+
+                .logoPhone {
+
+                    display: flex;
+                }
+
+                .mail {
+                    display: none;
+                }
+
+                .socialLinks {
+                    gap: 1rem;
+                }
+            }
+
+        }
+
+
+
+
+
+
+
+
+        .homeMore {
+            width: 100%;
+            gap: 3rem;
+            padding-bottom: 6rem;
+            padding-top: 0rem;
+
+            .quote {
+                width: 100%;
+
+                display: flex;
+
+                max-width: 100%;
+                gap: .25rem;
+                min-height: 40vh;
+                justify-content: center;
+                padding: 0 1rem;
+
+
+
+                h1 {
+                    height: 100%;
+                    width: 100%;
+                    text-align: left;
+
+                    gap: 0;
+                }
+
+                li {
+
+                    h4 {
+                        width: 100%;
+                        text-align: left;
+
+                    }
+                }
+
+            }
+
+            .experience {
+                width: 100%;
+                padding: 0 1rem;
+                gap: 1rem;
+
+                .centerFrame {
+                    flex-direction: column;
+                    gap: .75rem;
+
+                    .imgFrame {
+                        width: 100%;
+                    }
+
+                    .rightSide {
+                        width: 100%;
+                        gap: 2rem;
+
+                        .expList {
+                            gap: 1rem;
+
+                            .expItem {
+                                .titlesExp {
+                                    padding-bottom: .5rem;
+                                }
+                            }
+                        }
                     }
 
                     .ctaButton {
                         width: 100%;
-                        justify-content: center;
+                        align-items: center;
+
+                        a {
+                            justify-content: center;
+                            width: 100%;
+                        }
                     }
                 }
-
-                .imageCont {
-                    display: none;
-                }
             }
-        }
-    }
 
-    .Projects {
-
-        gap: 1rem;
-        padding-top: 6rem;
-        padding-bottom: 6rem;
-
-        .topText {
-            width: 100%;
-            padding: 0 1rem;
-            gap: .25rem;
-        }
-
-        .ProjectsFrame {
-            padding: 0rem 1rem;
-            display: flex;
-            flex-direction: column;
-            width: 100%;
-            gap: .75rem;
-
-            .ProjectClick {
-
-                min-height: 55vh;
-
-
-                .textContainer {
-                    padding: 1.5rem 1rem;
-
-                    align-content: end;
-                    justify-content: end;
-                }
-            }
-        }
-    }
-
-    .Project {
-        flex-direction: column;
-        display: flex;
-
-        .topFramedContent {
-            min-height: 100vh;
-            height: 78vh;
-            display: flex;
-            padding-top: 4rem;
-            margin-top: 0rem;
-
-            .centerDiv {
-                max-width: 100%;
+            .designSyst {
+                width: 100%;
                 padding: 0 1rem;
-                flex-direction: column-reverse;
-                justify-content: center;
-
-
-                .box {
-                    max-width: 100%;
-                    padding: .5rem;
-                    margin-top: 0;
-                }
-
-                .skillsFrame {
-                    flex-direction: column;
-                    justify-content: baseline;
-                    gap: 0.25rem;
-                    max-width: 70%;
-
-                }
-
-            }
-
-            .topImageContent {}
-        }
-
-
-        .frameWidth {
-            padding-top: 2rem;
-
-            .introProject {
-                max-width: 100vw;
-                padding: 0 1rem;
-                flex-direction: column;
-                margin-bottom: 2rem;
-                height: auto;
                 gap: 1rem;
 
-                .introTexts {
-                    width: 100%;
-                    gap: 1.5rem;
+                .phases {
+                    flex-direction: column;
+                    gap: .75rem;
 
-                    .titleFrame {
-                        gap: .25rem;
+                    .phase {
+                        max-width: 100%;
+                    }
+                }
+            }
+
+        }
+
+        .topFinal {
+            width: 100%;
+
+            .centerFrame {
+                flex-direction: column;
+                gap: 2rem;
+                max-width: 100%;
+                padding: 0 1rem;
+                justify-content: center;
+                align-items: center;
+
+                .heightFrame {
+
+
+
+                    .leftFrame {
+                        max-width: 100%;
+                        width: 100%;
+                        gap: 2rem;
+
+                        .textFrame {
+                            width: 100%;
+                            gap: 1rem;
+                        }
+
+                        .ctaButton {
+                            width: 100%;
+                            justify-content: center;
+                        }
+                    }
+
+                    .imageCont {
+                        display: none;
+                    }
+                }
+            }
+        }
+
+        .Projects {
+
+            gap: 1rem;
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+
+            .topText {
+                width: 100%;
+                padding: 0 1rem;
+                gap: .25rem;
+            }
+
+            .ProjectsFrame {
+                padding: 0rem 1rem;
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                gap: .75rem;
+
+                .ProjectClick {
+
+                    min-height: 55vh;
+
+
+                    .textContainer {
+                        padding: 1.5rem 1rem;
+
+                        align-content: end;
+                        justify-content: end;
+                    }
+                }
+            }
+        }
+
+        .Project {
+            flex-direction: column;
+            display: flex;
+
+            .topFramedContent {
+                min-height: 100vh;
+                height: 78vh;
+                display: flex;
+                padding-top: 4rem;
+                margin-top: 0rem;
+
+                .centerDiv {
+                    max-width: 100%;
+                    padding: 0 1rem;
+                    flex-direction: column-reverse;
+                    justify-content: center;
+
+
+                    .box {
+                        max-width: 100%;
+                        padding: .5rem;
+                        margin-top: 0;
                     }
 
                     .skillsFrame {
-                        justify-content: space-between;
+                        flex-direction: column;
+                        justify-content: baseline;
+                        gap: 0.25rem;
+                        max-width: 70%;
 
-                        .skills {
-                            padding: 0.125rem .25rem;
-                        }
                     }
-                }
-
-                .imageContainer {
-                    width: 100%;
-                    max-height: 70vh;
 
                 }
 
+                .topImageContent {}
             }
 
-            .projectDark {
 
+            .frameWidth {
                 padding-top: 2rem;
-                padding-bottom: 4rem;
-                gap: 2rem;
 
-                .objectives {
-                    flex-direction: column;
-                    gap: 1rem;
-                    width: 95%;
-                    max-width: 100%;
-                    align-items: center;
-                    justify-content: center;
-
-                    .objContainer {
-                        width: 100%;
-                        text-align: center;
-                        max-width: 100%;
-                        align-items: center;
-                        justify-content: center;
-                    }
-
-                    .roundShape {
-                        display: none;
-
-                    }
-
-                    .objectiveHalf {
-                        width: 100%;
-                        max-width: 100%;
-                        align-items: center;
-                        justify-content: center;
-                        text-align: center;
-                    }
-                }
-
-                .projectGallery {
-
-
+                .introProject {
                     max-width: 100vw;
                     padding: 0 1rem;
+                    flex-direction: column;
+                    margin-bottom: 2rem;
+                    height: auto;
+                    gap: 1rem;
 
-                    .frameGallery {
-                        gap: 0;
-                        align-self: center;
-                        flex-direction: column;
+                    .introTexts {
+                        width: 100%;
+                        gap: 1.5rem;
 
-                        .photoCarusell {
-                            aspect-ratio: 16/9;
-                            width: 100%;
-                            height: 100%;
+                        .titleFrame {
+                            gap: .25rem;
                         }
 
+                        .skillsFrame {
+                            justify-content: space-between;
 
-                        .controlButtonDesktop {
-                            display: none;
-                        }
-
-                        .mobilePhoneIcons {
-                            width: 100%;
-                            justify-content: space-around;
-                            display: flex;
-                            height: fit-content;
-                            align-items: center;
-                            padding-top: .5rem;
-
-                            .controlButton {
-                                width: 30%;
-                                text-align: center;
+                            .skills {
+                                padding: 0.125rem .25rem;
                             }
-
-                            span {
-                                font-size: 2rem;
-                                width: 100%;
-                            }
-
-                            .controlButtonMobile {
-                                display: flex;
-                            }
-                        }
-
-                        .photoCarusell {
-                            max-width: 100%;
                         }
                     }
+
+                    .imageContainer {
+                        width: 100%;
+                        max-height: 70vh;
+
+                    }
+
                 }
 
-                .galleryGrid {
-                    width: 100%;
-                    gap: .5rem;
-                    max-width: 100%;
-                    padding: 0 1rem;
-                    flex-direction: column;
+                .projectDark {
 
-                    .imagesFramed {
-                        display: flex;
+                    padding-top: 2rem;
+                    padding-bottom: 4rem;
+                    gap: 2rem;
+
+                    .objectives {
                         flex-direction: column;
-                        height: auto;
+                        gap: 1rem;
+                        width: 95%;
                         max-width: 100%;
+                        align-items: center;
+                        justify-content: center;
+
+                        .objContainer {
+                            width: 100%;
+                            text-align: center;
+                            max-width: 100%;
+                            align-items: center;
+                            justify-content: center;
+                        }
+
+                        .roundShape {
+                            display: none;
+
+                        }
+
+                        .objectiveHalf {
+                            width: 100%;
+                            max-width: 100%;
+                            align-items: center;
+                            justify-content: center;
+                            text-align: center;
+                        }
+                    }
+
+                    .projectGallery {
+
+
+                        max-width: 100vw;
+                        padding: 0 1rem;
+
+                        .frameGallery {
+                            gap: 0;
+                            align-self: center;
+                            flex-direction: column;
+
+                            .photoCarusell {
+                                aspect-ratio: 16/9;
+                                width: 100%;
+                                height: 100%;
+                            }
+
+
+                            .controlButtonDesktop {
+                                display: none;
+                            }
+
+                            .mobilePhoneIcons {
+                                width: 100%;
+                                justify-content: space-around;
+                                display: flex;
+                                height: fit-content;
+                                align-items: center;
+                                padding-top: .5rem;
+
+                                .controlButton {
+                                    width: 30%;
+                                    text-align: center;
+                                }
+
+                                span {
+                                    font-size: 2rem;
+                                    width: 100%;
+                                }
+
+                                .controlButtonMobile {
+                                    display: flex;
+                                }
+                            }
+
+                            .photoCarusell {
+                                max-width: 100%;
+                            }
+                        }
+                    }
+
+                    .galleryGrid {
                         width: 100%;
                         gap: .5rem;
-                        max-height: 100%;
+                        max-width: 100%;
+                        padding: 0 1rem;
+                        flex-direction: column;
 
-                        .imageCont {
-
-                            aspect-ratio: 16/9;
+                        .imagesFramed {
+                            display: flex;
+                            flex-direction: column;
+                            height: auto;
+                            max-width: 100%;
                             width: 100%;
-                            height: 100%;
+                            gap: .5rem;
+                            max-height: 100%;
 
-                            img {
+                            .imageCont {
 
+                                aspect-ratio: 16/9;
+                                width: 100%;
+                                height: 100%;
+
+                                img {
+
+                                    width: 100%;
+                                    aspect-ratio: 16/9;
+                                    object-fit: cover;
+                                }
+                            }
+                        }
+
+                        .galleryExplained {
+                            flex-direction: column-reverse;
+                            height: auto;
+
+                            .imageCont {
+                                max-height: 50%;
                                 width: 100%;
                                 aspect-ratio: 16/9;
-                                object-fit: cover;
+
+                                img {
+
+                                    width: 100%;
+
+                                    object-fit: cover;
+                                }
                             }
-                        }
-                    }
 
-                    .galleryExplained {
-                        flex-direction: column-reverse;
-                        height: auto;
-
-                        .imageCont {
-                            max-height: 50%;
-                            width: 100%;
-                            aspect-ratio: 16/9;
-
-                            img {
-
+                            .explainedText {
                                 width: 100%;
 
-                                object-fit: cover;
-                            }
-                        }
 
-                        .explainedText {
-                            width: 100%;
-
-
-                            p {
-                                width: 100%;
+                                p {
+                                    width: 100%;
+                                }
                             }
                         }
                     }
                 }
-            }
 
-            .takeaways {
+                .takeaways {
 
 
-                .takeawaysFrame {
-                    gap: 2rem;
-                    justify-content: center;
-                    flex-direction: column;
-                    max-width: 100vw;
-                    padding: 0 1rem;
-
-                    padding-bottom: 3rem;
-                    padding-top: 3rem;
-
-                    .centerFrame {
-
-                        display: flex;
+                    .takeawaysFrame {
+                        gap: 2rem;
+                        justify-content: center;
                         flex-direction: column;
-                        gap: .75rem;
-                        width: 100%;
-                        max-width: 100%;
+                        max-width: 100vw;
+                        padding: 0 1rem;
 
-                        .takeawayBox {
+                        padding-bottom: 3rem;
+                        padding-top: 3rem;
+
+                        .centerFrame {
+
+                            display: flex;
+                            flex-direction: column;
+                            gap: .75rem;
                             width: 100%;
-                            min-height: auto;
-                            gap: 0.25rem;
-                            padding: 1rem;
+                            max-width: 100%;
+
+                            .takeawayBox {
+                                width: 100%;
+                                min-height: auto;
+                                gap: 0.25rem;
+                                padding: 1rem;
+                            }
                         }
                     }
                 }
             }
+
+            .objective {
+                max-width: 100%;
+
+            }
+
+
         }
 
-        .objective {
-            max-width: 100%;
+        .ProjectsHigh {
+            padding-top: 3rem;
+            padding-bottom: 3rem;
 
-        }
+            .topText {
+                width: 100%;
+                padding: 0 1rem;
+                gap: 0;
+            }
 
-
-    }
-
-    .ProjectsHigh {
-        padding-top: 3rem;
-        padding-bottom: 3rem;
-
-        .topText {
-            width: 100%;
-            padding: 0 1rem;
-            gap: 0;
-        }
-
-        .ProjectsFrame {
-            width: 100%;
-            padding: 1rem 1rem;
-            gap: 1.5rem;
-            background-color: $Main_White;
-
-
-            .ProjectClick {
-                min-height: 35vh;
-                max-height: 35vh;
-                flex-direction: column;
-                justify-content: end;
+            .ProjectsFrame {
+                width: 100%;
+                padding: 1rem 1rem;
+                gap: 1.5rem;
                 background-color: $Main_White;
-                border: 1px solid $Main_White;
 
-                .textContainer {
-                    transform: translateY(0);
-                    transform: translateX(0);
-                    opacity: 100%;
-                    width: 100%;
-                    transition: opacity 0 ease-in-out, transform 0s ease-in-out;
+
+                .ProjectClick {
+                    min-height: 35vh;
+                    max-height: 35vh;
+                    flex-direction: column;
+                    justify-content: end;
                     background-color: $Main_White;
-                    padding: .75rem 0.25rem;
-                    border-bottom: $Main_Accent 1px solid;
-
-
-                    h2 {
-                        color: $Main_Accent;
-                    }
-
-                    h5 {
-                        color: $Main_Black;
-                    }
-
-
-
-                }
-
-                .imageContainer {
-                    transition: transform .0s ease-in-out;
-                    background-color: $Main_White;
-                }
-
-                &:hover {
-                    .imageContainer {
-                        transform: scale(0);
-                        transform: translateX(0);
-
-
-                    }
+                    border: 1px solid $Main_White;
 
                     .textContainer {
-                        opacity: 1;
                         transform: translateY(0);
+                        transform: translateX(0);
+                        opacity: 100%;
+                        width: 100%;
+                        transition: opacity 0 ease-in-out, transform 0s ease-in-out;
+                        background-color: $Main_White;
+                        padding: .75rem 0.25rem;
+                        border-bottom: $Main_Accent 1px solid;
+
+
+                        h2 {
+                            color: $Main_Accent;
+                        }
+
+                        h5 {
+                            color: $Main_Black;
+                        }
+
+
+
+                    }
+
+                    .imageContainer {
+                        transition: transform .0s ease-in-out;
+                        background-color: $Main_White;
+                    }
+
+                    &:hover {
+                        .imageContainer {
+                            transform: scale(0);
+                            transform: translateX(0);
+
+
+                        }
+
+                        .textContainer {
+                            opacity: 1;
+                            transform: translateY(0);
+                        }
                     }
                 }
             }
         }
-    }
 
-    .containerResults {
-        .results {
-            padding: 2rem 1rem;
+        .containerResults {
+            .results {
+                padding: 2rem 1rem;
 
-            .projectGallery {
-                height: 40vh;
-                padding: 0rem;
-            }
-        }
-    }
-
-    .containerProjects {
-        .textContainer {
-            padding: 1rem;
-            padding-top: 2rem;
-        }
-
-        .moreProjects {
-            padding: 1rem;
-            gap: 1rem;
-
-            .projectMore {
-                height: auto;
-                min-height: 30vh;
-                max-width: 80%;
-
-                .projectMoreTexts {
-                    padding: 1rem;
-
-                    h2 {
-                        font-size: 1.25rem;
-                        line-height: 1.25rem;
-                    }
-
-                    h4 {
-                        display: none;
-                    }
+                .projectGallery {
+                    height: 40vh;
+                    padding: 0rem;
                 }
             }
         }
-    }
 
-    .AboutMe {
-        max-width: 100vw;
-        min-width: 0;
-
-        .topSection {
-            max-width: 100vw;
-
-            .centerFrame {
-                max-width: 100%;
+        .containerProjects {
+            .textContainer {
                 padding: 1rem;
-                flex-direction: column;
+                padding-top: 2rem;
+            }
 
-                .leftFrame {
+            .moreProjects {
+                padding: 1rem;
+                gap: 1rem;
+
+                .projectMore {
+                    height: auto;
+                    min-height: 30vh;
+                    max-width: 80%;
+
+                    .projectMoreTexts {
+                        padding: 1rem;
+
+                        h2 {
+                            font-size: 1.25rem;
+                            line-height: 1.25rem;
+                        }
+
+                        h4 {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+
+        .AboutMe {
+            max-width: 100vw;
+            min-width: 0;
+
+            .topSection {
+                max-width: 100vw;
+
+                .centerFrame {
+                    max-width: 100%;
+                    padding: 1rem;
+                    flex-direction: column;
+
+                    .leftFrame {
+                        width: 100%;
+                        gap: 2rem;
+
+                        .cta {
+                            max-width: 100%;
+
+                            .butLetsWork {
+                                width: 100%;
+                                align-items: center;
+                                justify-content: center;
+                            }
+
+                        }
+                    }
+
+                }
+            }
+
+            .bottomSection {
+                width: 100%;
+                padding: 0 1rem;
+                gap: 3rem;
+
+                .profPro {
                     width: 100%;
-                    gap: 2rem;
+                    padding-top: 3rem;
+                    gap: 1rem;
 
-                    .cta {
-                        max-width: 100%;
+                    .centerFrame {
+                        flex-direction: column;
+                        gap: 1rem;
+
+                        .leftSide {
+                            max-width: 100%;
+                        }
+
+                        .rightSide {
+                            max-width: 100%;
+                            gap: 1rem;
+
+                            .cta {
+                                width: 100%;
+                                justify-self: left;
+                                padding-bottom: 4rem;
+
+                                .button {
+                                    width: 100%;
+                                    display: flex;
+                                    justify-content: flex-start;
+
+                                    .butLetsWork {
+                                        width: 100%;
+                                        align-items: center;
+                                        justify-content: center;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+
+                .tools {
+                    padding-bottom: 2rem;
+                    padding-top: 0;
+                    gap: 1rem;
+
+                    .titles {
+                        flex-direction: column;
+                        gap: 0;
+                    }
+
+                    .programSect {
+                        gap: 0.5rem;
+
+                        .bottomDiv {
+                            .skills {
+                                gap: 0.5rem;
+                            }
+
+                        }
+
+
+                        .programs {
+
+
+                            .prog {
+                                gap: .5rem;
+                                max-width: 3rem;
+
+                                img {
+                                    max-width: 2.75rem;
+                                }
+
+                                &:hover {
+
+                                    max-width: 4.5rem;
+
+                                    p {
+                                        opacity: 100%;
+                                        transition: all .2s ease-out;
+                                    }
+
+                                    img {
+                                        max-width: 3.25rem;
+                                        transition: all .2s ease-out;
+                                    }
+                                }
+                            }
+
+
+                        }
+
+                        .bottomDiv {
+                            gap: 1rem;
+
+                            .language {
+                                flex-direction: column;
+                                gap: .5rem;
+
+                                .leng {
+                                    display: flex;
+                                    flex-direction: column;
+                                    max-width: 100%;
+                                    gap: .5rem;
+
+                                    .lang {
+                                        max-width: 100%;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .cta {
+                    width: 100%;
+                    justify-self: left;
+                    padding-bottom: 4.5rem;
+
+                    .button {
+                        width: 100%;
+                        display: flex;
+                        justify-content: flex-start;
 
                         .butLetsWork {
                             width: 100%;
                             align-items: center;
                             justify-content: center;
                         }
-
-                    }
-                }
-
-            }
-        }
-
-        .bottomSection {
-            width: 100%;
-            padding: 0 1rem;
-            gap: 3rem;
-
-            .profPro {
-                width: 100%;
-                padding-top: 3rem;
-                gap: 1rem;
-
-                .centerFrame {
-                    flex-direction: column;
-                    gap: 1rem;
-
-                    .leftSide {
-                        max-width: 100%;
-                    }
-
-                    .rightSide {
-                        max-width: 100%;
-                        gap: 1rem;
-
-                        .cta {
-                            width: 100%;
-                            justify-self: left;
-                            padding-bottom: 4rem;
-
-                            .button {
-                                width: 100%;
-                                display: flex;
-                                justify-content: flex-start;
-
-                                .butLetsWork {
-                                    width: 100%;
-                                    align-items: center;
-                                    justify-content: center;
-                                }
-                            }
-                        }
                     }
                 }
             }
 
-
-            .tools {
-                padding-bottom: 2rem;
+            .black {
                 padding-top: 0;
-                gap: 1rem;
-
-                .titles {
-                    flex-direction: column;
-                    gap: 0;
-                }
-
-                .programSect {
-                    gap: 0.5rem;
-
-                    .bottomDiv {
-                        .skills {
-                            gap: 0.5rem;
-                        }
-
-                    }
 
 
-                    .programs {
-
-
-                        .prog {
-                            gap: .5rem;
-                            max-width: 3rem;
-
-                            img {
-                                max-width: 2.75rem;
-                            }
-
-                            &:hover {
-
-                                max-width: 4.5rem;
-
-                                p {
-                                    opacity: 100%;
-                                    transition: all .2s ease-out;
-                                }
-
-                                img {
-                                    max-width: 3.25rem;
-                                    transition: all .2s ease-out;
-                                }
-                            }
-                        }
-
-
-                    }
-
-                    .bottomDiv {
-                        gap: 1rem;
-
-                        .language {
-                            flex-direction: column;
-                            gap: .5rem;
-
-                            .leng {
-                                display: flex;
-                                flex-direction: column;
-                                max-width: 100%;
-                                gap: .5rem;
-
-                                .lang {
-                                    max-width: 100%;
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            .cta {
-                width: 100%;
-                justify-self: left;
-                padding-bottom: 4.5rem;
-
-                .button {
+                .myExp {
+                    padding: 0 1rem;
+                    padding-top: 4.5rem;
+                    padding-bottom: 0;
+                    gap: 1.5rem;
                     width: 100%;
-                    display: flex;
-                    justify-content: flex-start;
-
-                    .butLetsWork {
-                        width: 100%;
-                        align-items: center;
-                        justify-content: center;
-                    }
-                }
-            }
-        }
-
-        .black {
-            padding-top: 0;
 
 
-            .myExp {
-                padding: 0 1rem;
-                padding-top: 4.5rem;
-                padding-bottom: 0;
-                gap: 1.5rem;
-                width: 100%;
-
-
-                .centerFrame {
-                    gap: 2.5rem;
-                    flex-direction: column;
-
-                    .side {
+                    .centerFrame {
                         gap: 2.5rem;
+                        flex-direction: column;
+
+                        .side {
+                            gap: 2.5rem;
+                        }
                     }
                 }
-            }
 
-            .cta {
-                width: 100%;
-                justify-self: left;
-
-
-                .button {
+                .cta {
                     width: 100%;
-                    display: flex;
-                    justify-content: flex-start;
+                    justify-self: left;
 
-                    .butLetsWork {
+
+                    .button {
                         width: 100%;
-                        align-items: center;
-                        justify-content: center;
+                        display: flex;
+                        justify-content: flex-start;
+
+                        .butLetsWork {
+                            width: 100%;
+                            align-items: center;
+                            justify-content: center;
+                        }
                     }
                 }
+
             }
+
 
         }
 
-
-    }
-
-    .hide {
-        display: none !important;
+        .hide {
+            display: none !important;
+        }
     }
 }
-}
-
